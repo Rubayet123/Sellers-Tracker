@@ -1,5 +1,15 @@
 seller_id,domain,name,seller_type,first_seen,last_seen,removed_on,date_source
+da4ac989-71d3-411d-85b9-b87d1286323a,wire.report,"Jamsons Holdings, LLC",PUBLISHER,2026-12-12,2026-12-12,,tracker
+20a4a097-01b0-41dc-9450-abf4d156e940,willitexpire.org,Chris Blessy Nirmal,PUBLISHER,2026-12-12,2026-12-12,,tracker
+63ab854f-2bb2-4c68-9be5-b112fcca1e8f,soultarot.de,Honeygoat GmbH,PUBLISHER,2026-12-12,2026-12-12,,tracker
+c27b6f51-05a4-401f-843d-b183b219c005,snowpredictor.ca,SYED JONE ALIA MEHDI RAZA,PUBLISHER,2026-12-12,2026-12-12,,tracker
 42267d7a-9281-4767-b857-518644f0d5b7,owningafender.com,Owning A Fender,PUBLISHER,2026-12-12,2026-12-12,,tracker
+be29e408-fc2e-4708-9a94-185801df8db7,neocalculator.net,NeoCalculator.net,PUBLISHER,2026-12-12,2026-12-12,,tracker
+9fe5669e-009a-4d61-9e65-61739d32e550,ghostsofbaltimore.org,Tom Cochran,PUBLISHER,2026-12-12,2026-12-12,,tracker
+98069be8-133f-485c-a4b2-a7d37eb9f8d5,getgovtiphonenow.com,TechGrant Assistance,PUBLISHER,2026-12-12,2026-12-12,,tracker
+e1ba7497-df36-4068-8cfb-de14a37062ad,fashionsosimple.com,MOHD SHAHID KHAN,PUBLISHER,2026-12-12,2026-12-12,,tracker
+a64d995a-447a-486b-99c9-4012a9d3c435,cooktimeguide.com,Meetkumar Dhanani,PUBLISHER,2026-12-12,2026-12-12,,tracker
+44f83d14-e452-4feb-9c0b-053b6815236d,believersbio.com,Sherifdeen Bakare,PUBLISHER,2026-12-12,2026-12-12,,tracker
 3e8bc660-7853-431e-8d69-d2a0616d6784,triviverse.com,Triviverse,PUBLISHER,2026-12-10,2026-12-12,,tracker
 996a9a62-67c5-4457-ad47-9c59ccbbeec9,quizhq.net,ReEnchanted LLC,PUBLISHER,2026-12-10,2026-12-12,,tracker
 a71302802b05a68b18f5b95dbd7de114,magicalkitchen.it,Magical Kitchen,PUBLISHER,2026-12-10,2026-12-12,,tracker
@@ -176,7 +186,7 @@ ab97c35e-37ab-4918-820a-b48964532241,337.news,Dalton Lane Barro,PUBLISHER,2026-1
 00fae6b8-bdbd-4e88-bf73-6c97165edd64,voicetypetest.com,Sopon Roy,PUBLISHER,2026-11-23,2026-12-12,,tracker
 ea7721bf-1b32-4c52-91eb-0364b7543fa2,slangscope.com,slangscope,PUBLISHER,2026-11-23,2026-12-12,,tracker
 39301451-28d1-462a-a904-82b34dc026d5,propertytaxbystate.com,Daniel Peimbert Davalos,PUBLISHER,2026-11-23,2026-12-12,,tracker
-fce830b9-8eff-408b-8f81-5912b9a2b0bd,mysticpixels.site,mystic,PUBLISHER,2026-11-23,2026-12-12,,tracker
+fce830b9-8eff-408b-8f81-5912b9a2b0bd,mysticpixels.site,mystic,PUBLISHER,2026-11-23,2026-12-12,2026-12-12,tracker
 56ef75e2-5f66-4ece-9d26-9718280901f5,maxkent.co.uk,max kent,PUBLISHER,2026-11-23,2026-12-12,,tracker
 bcf34a7bf323f458fe5ea14f839d7514,make-fabulous-cakes.com,Make Fabulous Cakes,PUBLISHER,2026-11-23,2026-12-12,,tracker
 8f91feb4-e760-4bc4-91d5-0ab4dcd1f802,lineupscout.com,Oak Hill Growth LLC,PUBLISHER,2026-11-23,2026-12-12,,tracker
@@ -698,7 +708,7 @@ a2667628-7591-4d55-8d1b-e27aea2085d3,mydecorarea.com,Shama Shafiq,PUBLISHER,2026
 efb19dc1-310e-42e3-9c5f-2ff9792a1fcd,glitchndealz.com,Debra Hebert,PUBLISHER,2026-11-04,2026-12-12,,tracker
 abc9d1ca-ad72-459c-bd31-1b8dd58bf7a0,femorias.com,Femorias,PUBLISHER,2026-11-04,2026-12-12,,tracker
 8d52458c-a4c5-4d98-8702-5b62e5cc8969,exitstageteach.com.au,Lauren Veling,PUBLISHER,2026-11-04,2026-12-12,,tracker
-11b19ef2-ba57-4c79-b2e0-be0aab2aaf23,everytimepuns.com,everytimepuns,PUBLISHER,2026-11-04,2026-12-12,,tracker
+11b19ef2-ba57-4c79-b2e0-be0aab2aaf23,everytimepuns.com,everytimepuns,PUBLISHER,2026-11-04,2026-12-12,2026-12-12,tracker
 f007dcc2-9193-429a-8ab3-a6b6495deb76,dubname.com,Ali Ammar,PUBLISHER,2026-11-04,2026-12-12,,tracker
 a22115b7-dc37-4066-9a6a-9d9a3aeb3566,drcockatiel.com,Red Gem Group Pty LTD,PUBLISHER,2026-11-04,2026-12-12,,tracker
 0e4a266d-fcf7-4ee7-abf7-8d5746ab8745,cutecrayon.com,Are You Content? ApS,PUBLISHER,2026-11-04,2026-12-12,,tracker
