@@ -1,14 +1,32 @@
 seller_id,domain,name,seller_type,first_seen,last_seen,removed_on,date_source
+6b1c3c1bb5960c6fe64c5722,redszone.com,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6633c6cb27ea4945e696e187,pokedoku.com,Doku Games LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b05a5a69b3f6846578d6183,pokedoku.com,Doku Games LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6b1836bf0428dd5d2314a6a3,pokeden.io,Brian Guerra,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6b1836bfab8c415d2353eb28,pokeden.io,Brian Guerra,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6b12f7d1d841b051017a8443,physicstribune.com,SEMPROS LTD,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6b12f3b2f39ad3387c8907da,outputlag.com,Steven Mills,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6b12f3b28d5535387c771459,outputlag.com,Aivium LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b1c39c6fa68bf4c9a945eb9,ontariofishingforums.com,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b1c3afb279cb56726f94fb2,myrav4ev.com,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b1b102cceed982d15d2c714,myimiev.com,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b1ae89cc2b13532fbca1da6,mychevysparkev.com,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b1acf0902be04028664f9b5,myaudia3etron.com,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b1c21f98b63e82dd4130dbf,mtsforum.com,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+68f10304cee4f01d3f3970d9,minecraft-guides.com,Phillip Clarke,PUBLISHER,2026-12-16,2026-12-16,,tracker
+68f103041970911d3f676d58,minecraft-guides.com,Phillip Clarke,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b1c34b1c155023309f65555,mantidforum.net,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b12fec8d960cb78565b91db,lemonindex.com,Westbrook Software LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b12fec86a59747856dfc653,lemonindex.com,Elijah Westbrook,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b1c38b805f6cb509b5cc336,kokaneefishingforum.com,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b1b130a5853bf3d52a11049,innspiring.com,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6afdf408a4815b6f285424ac,hungrycuriouskat.com,Katrina Quitevis,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6afdf408f87b3b6f2803a8ee,hungrycuriouskat.com,Katrina Quitevis,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6b1344f9afcab93e2f7b33a0,dreameecrochet.com,Petra Salisbury,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b1c25bdee03144c5743b15f,classicgoldwings.com,Cultured Media LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6adfa79acf5cf95ee9ae6f6e,allthingsmanny.com,Emmanuel Hernandez,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6adfa79ae40cf35ee9f9454f,allthingsmanny.com,Emmanuel Hernandez,PUBLISHER,2026-12-16,2026-12-16,,tracker
+6b102850c0bf964c1895e7f2,17-and-0.com,Deep South Software LLC,PUBLISHER,2026-12-16,2026-12-16,,tracker
 6b0e2d28b416790e13b59049,leescooking.com,Leanne Wilson,PUBLISHER,2026-12-13,2026-12-16,,tracker
 6b0e2d27dd5fb30e13461049,leescooking.com,Leanne Wilson,PUBLISHER,2026-12-13,2026-12-16,,tracker
 6b00b0c59f96b03523a107ea,usclublax.com,"US Club Lacrosse, LLC",PUBLISHER,2026-12-12,2026-12-16,,tracker
@@ -192,8 +210,8 @@ seller_id,domain,name,seller_type,first_seen,last_seen,removed_on,date_source
 6aeb9f352a694d3956b05caf,academo.org,Edward Ball,PUBLISHER,2026-11-14,2026-12-16,,tracker
 6ae10311af7668756c2103ae,thekindergartensmorgasboard.com,"Kindergarten Smorgasboard, LLC",PUBLISHER,2026-11-13,2026-12-16,,tracker
 6ae10311ba4783756cc8da17,thekindergartensmorgasboard.com,Jason Warren,PUBLISHER,2026-11-13,2026-12-16,,tracker
-6ae0f40dc893d31cf2e0eb8c,recoverystarts.com,Derick McCorriston,PUBLISHER,2026-11-13,2026-12-16,,tracker
-6ae0f40d39873e1cf20379aa,recoverystarts.com,Derick McCorriston,PUBLISHER,2026-11-13,2026-12-16,,tracker
+6ae0f40dc893d31cf2e0eb8c,recoverystarts.com,Derick McCorriston,PUBLISHER,2026-11-13,2026-12-16,2026-12-16,tracker
+6ae0f40d39873e1cf20379aa,recoverystarts.com,Derick McCorriston,PUBLISHER,2026-11-13,2026-12-16,2026-12-16,tracker
 6aa2c9774e70305d6db4e875,randombibleizer.com,Divine Brands KFT.,PUBLISHER,2026-11-13,2026-12-16,,tracker
 6ae4cb3c0628b657a2dd29d9,soiltemps.com,SoilTemps LLC,PUBLISHER,2026-11-12,2026-12-16,,tracker
 6ae4cb3c29348457a27d83b6,soiltemps.com,SoilTemps LLC,PUBLISHER,2026-11-12,2026-12-16,,tracker
@@ -9085,8 +9103,8 @@ seller_id,domain,name,seller_type,first_seen,last_seen,removed_on,date_source
 694c16a5c737b44cbd763711,growinginthegarden.com,"Growing in the Garden, LLC",PUBLISHER,2026-09-02,2026-12-16,,tracker
 571e78589c21cea106af9ee1,growinghandsonkids.com,"Growing Hands-On Kids, LLC",PUBLISHER,2026-09-02,2026-12-16,,tracker
 6233884d2f1b757088def8ab,growinghandsonkids.com,Growing Hands-On Kids LLC,PUBLISHER,2026-09-02,2026-12-16,,tracker
-691792e70ed1b9750e26a74a,growingdawn.com,Tiffany Brewer,PUBLISHER,2026-09-02,2026-12-16,,tracker
-691792e7c07377750e8ae241,growingdawn.com,Tiffany Brewer,PUBLISHER,2026-09-02,2026-12-16,,tracker
+691792e70ed1b9750e26a74a,growingdawn.com,Tiffany Brewer,PUBLISHER,2026-09-02,2026-12-16,2026-12-16,tracker
+691792e7c07377750e8ae241,growingdawn.com,Tiffany Brewer,PUBLISHER,2026-09-02,2026-12-16,2026-12-16,tracker
 570c0894f16ccca05774eff6,growingajeweledrose.com,Crystal Underwood,PUBLISHER,2026-09-02,2026-12-16,,tracker
 6233884d51b849708867af95,growingajeweledrose.com,Crystal Underwood,PUBLISHER,2026-09-02,2026-12-16,,tracker
 603d09df2ced9f2d19a649d5,growfully.com,"Back to Her Roots, LLC",PUBLISHER,2026-09-02,2026-12-16,,tracker
