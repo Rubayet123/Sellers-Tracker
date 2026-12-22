@@ -1,31 +1,31 @@
 {
-  "timestamp_utc": "2026-12-21T16:38:48.291440+00:00",
-  "date": "2026-12-21",
-  "total_tracked_ecosystem": 30491,
-  "active_ecosystem": 27333,
+  "timestamp_utc": "2026-12-22T14:47:56.511761+00:00",
+  "date": "2026-12-22",
+  "total_tracked_ecosystem": 30499,
+  "active_ecosystem": 27342,
   "graduated_count": 633,
   "journey_to_raptive_count": 344,
-  "dual_active_count": 287,
+  "dual_active_count": 286,
   "raptive_tracked_count": 13564,
   "journey": {
     "network": "JOURNEY",
-    "total_tracked": 15507,
-    "active_sellers": 11509,
-    "removed_sellers": 3998,
-    "live_feed_count": 11509,
-    "new_today": 8,
-    "removed_today": 1,
-    "reactivated_today": 0
+    "total_tracked": 15516,
+    "active_sellers": 11517,
+    "removed_sellers": 3999,
+    "live_feed_count": 11517,
+    "new_today": 9,
+    "removed_today": 3,
+    "reactivated_today": 2
   },
   "mediavine_core": {
     "network": "MEDIAVINE_CORE",
-    "total_tracked": 9647,
-    "active_sellers": 9300,
-    "removed_sellers": 347,
-    "live_feed_count": 9300,
-    "new_today": 3,
-    "removed_today": 0,
-    "reactivated_today": 0
+    "total_tracked": 9648,
+    "active_sellers": 9299,
+    "removed_sellers": 349,
+    "live_feed_count": 9299,
+    "new_today": 1,
+    "removed_today": 3,
+    "reactivated_today": 1
   },
   "raptive": {
     "network": "RAPTIVE",
@@ -33,7 +33,7 @@
     "active_sellers": 13234,
     "removed_sellers": 330,
     "live_feed_count": 13235,
-    "new_today": 9,
+    "new_today": 0,
     "removed_today": 0,
     "reactivated_today": 0
   }
